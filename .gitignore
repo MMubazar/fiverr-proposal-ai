@@ -1,0 +1,23 @@
+# dependencies
+**/node_modules/
+
+# env
+**/.env
+**/.env.local
+**/.env*.local
+
+# builds
+backend/dist/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+
+# logs
+*.log
+npm-debug.log*
+
+# misc
+.DS_Store
+**/coverage/
+.idea/
+.vscode/
